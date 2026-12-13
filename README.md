@@ -33,6 +33,4 @@ An Excel dashboard that compares 25 U.S. cities on cost of living, taxes, weathe
 - [NCES](https://nces.ed.gov/) and [BLS](https://www.bls.gov/) (employment)
 - [Tax-Rates.org](https://www.tax-rates.org/taxtables/income-tax-by-state) (taxes)
 
-## Team
 
-Group project at UMass Amherst by Anish Bachal, Asmita Gupta and Amlan Sengupta.
